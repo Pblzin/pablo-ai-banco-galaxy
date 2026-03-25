@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pablo Bank - Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="stars"></canvas>
+
+<header>
+  <h1>Pablo Bank</h1>
+  <p>Sistema financeiro intergalactico</p>
+</header>
+
+<div class="tabs">
+  <button onclick="trocarAba(0)">Conta 1</button>
+  <button onclick="trocarAba(1)">Conta 2</button>
+  <button onclick="trocarAba(2)">Conta 3</button>
+</div>
+
+<div class="container">
+
+  <div class="dashboard">
+    <h2>Dashboard</h2>
+    <p id="saldo">Saldo: R$ 0</p>
+
+    <canvas id="grafico" height="100"></canvas>
+
+    <button onclick="depositar()">Depositar</button>
+    <button onclick="sacar()">Sacar</button>
+    <button onclick="analisarCredito()">Analisar Credito</button>
+
+    <div id="loading" style="display:none;">(Analisando credito...)</div>
+
+    <div id="cartao" class="cartao"></div>
+  </div>
+
+  <div class="side-panel">
+    <div class="chat">
+      <h3>Pablo IA</h3>
+
+      <div id="chatBox" class="chat-box">
+        <p>Seja Bem Vindo a Pablo IA Bank</p>
+      </div>
+
+      <input id="userInput" placeholder="Digite algo...">
+      <button onclick="enviarMensagem()">Enviar</button>
+      <button onclick="hackear()" id="btnHacker">Modo Hacker</button>
+      <div id="hack" style="display:none;"></div>
+    </div>
+
+    <div id="extrato">
+      <h3>Extrato</h3>
+      <ul id="listaExtrato"></ul>
+    </div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
